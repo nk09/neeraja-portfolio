@@ -359,6 +359,90 @@
       "type": "workflow",
       "slug": "amazonsagemakerjumpstart2026yeartodateinreview",
       "date": "2026-10-20"
+    },
+    "multiregiondisasterrecoveryforamazonapigatewaywebsocketapis": {
+      "title": "Multi-region disaster recovery for Amazon API Gateway WebSocket APIs",
+      "summary": "Generated workflow post (2026-10-27)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "multiregiondisasterrecoveryforamazonapigatewaywebsocketapis",
+      "date": "2026-10-27"
+    },
+    "preparewebcontentforamazonbedrockknowledgebaseswithcrawl4ai": {
+      "title": "Prepare web content for Amazon Bedrock Knowledge Bases with Crawl4AI",
+      "summary": "Generated workflow post (2026-11-03)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "preparewebcontentforamazonbedrockknowledgebaseswithcrawl4ai",
+      "date": "2026-11-03"
+    },
+    "whyismykubernetesjobstillpendingtracingkueueadmissionwithheadlamp": {
+      "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
+      "summary": "Generated workflow post (2026-11-10)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "whyismykubernetesjobstillpendingtracingkueueadmissionwithheadlamp",
+      "date": "2026-11-10"
+    },
+    "otelunpluggedeuatfosdem2027": {
+      "title": "OTel Unplugged EU at FOSDEM 2027",
+      "summary": "Generated workflow post (2026-11-17)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "otelunpluggedeuatfosdem2027",
+      "date": "2026-11-17"
+    },
+    "kubernetesv138sneakpeek": {
+      "title": "Kubernetes v1.38 Sneak Peek",
+      "summary": "Generated workflow post (2026-11-24)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "kubernetesv138sneakpeek",
+      "date": "2026-11-24"
+    },
+    "whenasyncwindowcloseshowargocdselfhealskippedthemigrationhook": {
+      "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
+      "summary": "Generated workflow post (2026-12-02)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "whenasyncwindowcloseshowargocdselfhealskippedthemigrationhook",
+      "date": "2026-12-02"
+    },
+    "howmeltwaterboostedelasticsearchperformancewithawsgraviton4": {
+      "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+      "summary": "Generated workflow post (2026-12-08)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "howmeltwaterboostedelasticsearchperformancewithawsgraviton4",
+      "date": "2026-12-08"
     }
   },
   "insights": {
@@ -631,6 +715,97 @@
       "type": "insight",
       "slug": "aproductionlessononplatformengineeringanddeveloperexperience",
       "date": "2026-10-23"
+    },
+    "aproductionlessononrunbookqualityandoperationaldocumentation": {
+      "title": "A production lesson on runbook quality and operational documentation",
+      "summary": "Generated insight post (2026-10-30)",
+      "tags": [
+        "sre",
+        "reliability",
+        "oncall",
+        "devops"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononrunbookqualityandoperationaldocumentation",
+      "date": "2026-10-30"
+    },
+    "aproductionlessononterraformandinfrastructureascodeatscale": {
+      "title": "A production lesson on Terraform and infrastructure-as-code at scale",
+      "summary": "Generated insight post (2026-11-06)",
+      "tags": [
+        "terraform",
+        "iac",
+        "devops",
+        "cloud"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononterraformandinfrastructureascodeatscale",
+      "date": "2026-11-06"
+    },
+    "aproductionlessononcicdpipelinereliabilityanddeploymentsafety": {
+      "title": "A production lesson on CI/CD pipeline reliability and deployment safety",
+      "summary": "Generated insight post (2026-11-13)",
+      "tags": [
+        "cicd",
+        "devops",
+        "automation",
+        "sre"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononcicdpipelinereliabilityanddeploymentsafety",
+      "date": "2026-11-13"
+    },
+    "aproductionlessononkubernetesclusteroperationsandfailurepatterns": {
+      "title": "A production lesson on Kubernetes cluster operations and failure patterns",
+      "summary": "Generated insight post (2026-11-20)",
+      "tags": [
+        "kubernetes",
+        "sre",
+        "devops",
+        "platformengineering"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononkubernetesclusteroperationsandfailurepatterns",
+      "date": "2026-11-20"
+    },
+    "aproductionlessononsloserrorbudgetsandreliabilityconversations": {
+      "title": "A production lesson on SLOs, error budgets, and reliability conversations",
+      "summary": "Generated insight post (2026-11-27)",
+      "tags": [
+        "sre",
+        "reliability",
+        "observability",
+        "devops"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononsloserrorbudgetsandreliabilityconversations",
+      "date": "2026-11-27"
+    },
+    "aproductionlessononcloudarchitecturecostoptimization": {
+      "title": "A production lesson on cloud architecture cost optimization",
+      "summary": "Generated insight post (2026-12-04)",
+      "tags": [
+        "finops",
+        "cloud",
+        "kubernetes",
+        "devops"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononcloudarchitecturecostoptimization",
+      "date": "2026-12-04"
+    },
+    "aproductionlessononzerodowntimedeploymentsandrollbackstrategies": {
+      "title": "A production lesson on zero-downtime deployments and rollback strategies",
+      "summary": "Generated insight post (2026-12-12)",
+      "tags": [
+        "cicd",
+        "devops",
+        "sre",
+        "reliability"
+      ],
+      "type": "insight",
+      "slug": "aproductionlessononzerodowntimedeploymentsandrollbackstrategies",
+      "date": "2026-12-12"
     }
   },
   "_meta": {
