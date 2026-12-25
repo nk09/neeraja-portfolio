@@ -625,7 +625,7 @@
     },
     "aproductionlessononkafkaandeventstreamingreliability": {
       "title": "A production lesson on Kafka and event streaming reliability",
-      "summary": "Generated insight post (2026-08-28)",
+      "summary": "Generated insight post (2026-12-25)",
       "tags": [
         "kafka",
         "streaming",
@@ -634,7 +634,7 @@
       ],
       "type": "insight",
       "slug": "aproductionlessononkafkaandeventstreamingreliability",
-      "date": "2026-08-28"
+      "date": "2026-12-25"
     },
     "aproductionlessononobservabilitystrategyandopentelemetryinproduction": {
       "title": "A production lesson on observability strategy and OpenTelemetry in production",
