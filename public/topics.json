@@ -467,6 +467,18 @@
       "type": "workflow",
       "slug": "howwebuiltacomposableclinicaldatalayeratmerckcoinc",
       "date": "2026-12-22"
+    },
+    "whencanyouretireasigningalgorithm": {
+      "title": "When can you retire a signing algorithm?",
+      "summary": "Generated workflow post (2026-12-29)",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes"
+      ],
+      "type": "workflow",
+      "slug": "whencanyouretireasigningalgorithm",
+      "date": "2026-12-29"
     }
   },
   "insights": {
@@ -625,7 +637,7 @@
     },
     "aproductionlessononkafkaandeventstreamingreliability": {
       "title": "A production lesson on Kafka and event streaming reliability",
-      "summary": "Generated insight post (2026-08-28)",
+      "summary": "Generated insight post (2026-12-25)",
       "tags": [
         "kafka",
         "streaming",
@@ -634,7 +646,7 @@
       ],
       "type": "insight",
       "slug": "aproductionlessononkafkaandeventstreamingreliability",
-      "date": "2026-08-28"
+      "date": "2026-12-25"
     },
     "aproductionlessononobservabilitystrategyandopentelemetryinproduction": {
       "title": "A production lesson on observability strategy and OpenTelemetry in production",
@@ -651,7 +663,7 @@
     },
     "aproductionlessonongitopsdriftandconfigurationmanagement": {
       "title": "A production lesson on GitOps drift and configuration management",
-      "summary": "Generated insight post (2026-09-11)",
+      "summary": "Generated insight post (2027-01-01)",
       "tags": [
         "gitops",
         "kubernetes",
@@ -660,7 +672,7 @@
       ],
       "type": "insight",
       "slug": "aproductionlessonongitopsdriftandconfigurationmanagement",
-      "date": "2026-09-11"
+      "date": "2027-01-01"
     },
     "aproductionlessononsecretsmanagementandsecurityinplatformengineering": {
       "title": "A production lesson on secrets management and security in platform engineering",
